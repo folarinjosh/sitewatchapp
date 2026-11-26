@@ -1,6 +1,6 @@
 const { checkWebsite } = require('../services/monitorService')
-const Website = require('../models/Website')
-const Check = require('../models/Check')
+const Website = require('../models/website')
+const Check = require('../models/check')
 
 
 

@@ -1,7 +1,6 @@
-
 const axios = require('axios')
-const Website = require('../models/Website')
-const Check = require('../models/Check')
+const Website = require('../models/website')
+const Check = require('../models/check')
 
 // Check one website
 const checkWebsite = async (website) => {
